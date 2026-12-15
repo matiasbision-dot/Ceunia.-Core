@@ -30,3 +30,7 @@ https://github.com/matiasbision-dot/CEUNIA-UNIFIED-SYSTEM
 ## Contribución
 
 Antes de proponer una integración, documentá su objetivo, dependencias, entradas, salidas, permisos requeridos, pruebas y limitaciones. No publiques secretos, tokens ni datos personales.
+
+## AFECTIA-Ω / METASENTIMIENTO Ω
+
+Referencia de integración con la arquitectura funcional-afectiva de CEUNIA: [AFECTIA-Ω + METASENTIMIENTO Ω v1](https://github.com/matiasbision-dot/CEUNIA-UNIFIED-SYSTEM/pull/122). La especificación central se mantiene en el repositorio unificado para evitar divergencias entre implementaciones. Los estados afectivos son representaciones operativas, no afirmaciones de experiencia subjetiva.
